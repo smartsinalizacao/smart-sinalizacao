@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>SMART SINALIZAÇÃO</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{margin:0;font-family:Arial;background:#0b0b0b;color:#fff}
+header{background:#8b0000;padding:15px;text-align:center;font-size:26px;font-weight:bold}
+section{padding:40px;max-width:1100px;margin:auto}
+h2{color:#ff2b2b}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.gallery img{width:100%;background:#fff;padding:10px;border-radius:8px}
+.chat, .login{background:#111;padding:20px;border-radius:10px;max-width:400px}
+input,button{width:100%;padding:12px;margin:8px 0;border-radius:5px;border:none}
+button{background:#ff2b2b;color:#fff;font-weight:bold}
+.msg{margin:5px 0}
+.admin{color:#ff2b2b}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25d366;
+color:#fff;padding:15px;border-radius:50%;font-size:22px}
+footer{background:#000;padding:15px;text-align:center;color:#aaa}
+</style>
+</head>
+<body>
+
+<header>SMART SINALIZAÇÃO</header>
+
+<section>
+<h2>Troca de Sinalizadores de Ambulância</h2>
+<p>Especialistas em giroflex e sinalização de emergência.</p>
+</section>
+
+<section class="gallery">
+<img src="https://images.pexels.com/photos/40568/ambulance-emergency-emergency-vehicle-40568.jpeg">
+<img src="https://images.pexels.com/photos/5726795/pexels-photo-5726795.jpeg">
+</section>
+
+<section>
+<h2>Chat com Atendimento</h2>
+<div class="chat" id="chat">
+<div class="msg admin">IA Smart: Olá! Posso ajudar com orçamento.</div>
+</div>
+<input id="msg" placeholder="Digite sua mensagem">
+<button onclick="send()">Enviar</button>
+</section>
+
+<section>
+<h2>Login / Cadastro</h2>
+<div class="login">
+<input id="email" placeholder="Email">
+<input id="pass" type="password" placeholder="Senha">
+<button onclick="login()">Entrar</button>
+</div>
+</section>
+
+<section>
+<h2>Contato</h2>
+<p>Email: smartsinalicao@gmail.com</p>
+<p>Telefone / WhatsApp: (81) 98792-1890</p>
+</section>
+
+<footer>© 2026 SMART SINALIZAÇÃO</footer>
+
+<a class="whatsapp" href="https://wa.me/5581987921890" target="_blank">💬</a>
+
+<script>
+function send(){
+ let m=document.getElementById('msg').value;
+ if(!m) return;
+ document.getElementById('chat').innerHTML+=`<div class='msg'>Você: ${m}</div>`;
+ document.getElementById('chat').innerHTML+=`<div class='msg admin'>IA Smart: Recebemos sua mensagem.</div>`;
+ document.getElementById('msg').value='';
+}
+function login(){
+ alert('Login salvo (modo simples)');
+}
+</script>
+
+</body>
+</html>
